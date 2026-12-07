@@ -66,8 +66,7 @@ fun RainbowApp(){
             containerColor=bg,
             topBar={TopAppBar(title={
                 Row(verticalAlignment=Alignment.CenterVertically){
-                    if(runCatching{painterResource(R.drawable.rainbow_logo)}.isSuccess)
-                        Image(painterResource(R.drawable.rainbow_logo),null,Modifier.size(48.dp))
+                    Image(painterResource(R.drawable.rainbow_logo),null,Modifier.size(48.dp))
                     Column{Text("Rainbow Electronics",fontWeight=FontWeight.ExtraBold);Text(tr("CCTV • Computers • Networking","সিসিটিভি • কম্পিউটার • নেটওয়ার্ক"),style=MaterialTheme.typography.labelSmall)}
                 }
             },actions={

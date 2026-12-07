@@ -1,5 +1,4 @@
 # Rainbow Electronics Android App
-https://mdsirajtanvir-commits.github.io/rainbowelectronics901/
 
 This project is a bilingual (Bangla + English) Android starter app for CCTV, computer servicing and networking.
 

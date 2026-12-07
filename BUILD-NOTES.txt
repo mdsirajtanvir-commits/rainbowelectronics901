@@ -1,0 +1,7 @@
+Rainbow Electronics Android project
+
+Build configuration: Android Gradle Plugin 8.7.3, Kotlin 2.0.21, Gradle 8.9, JDK 17, compileSdk 35.
+The Compose logo-loading expression was simplified to avoid calling a composable from runCatching.
+The GitHub Actions workflow builds app/build/outputs/apk/debug/app-debug.apk and uploads it as an artifact.
+
+This archive has not been compiled in this environment; the APK build must still be run in Android Studio/AndroidIDE or a cloud CI runner.
